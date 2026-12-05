@@ -1,0 +1,41 @@
+"Games"
+{
+	"#default"
+	{
+		"Offsets"
+		{
+			"SetSimulationTimestep"
+			{
+				"linux"	 "38"
+				"windows"	 "37"
+			}
+		}
+
+		"Addresses"
+		{
+			"physenv"
+			{
+				"windows"
+				{
+					"signature" "physenv"
+					"read"	"2"
+				}
+				"linux"
+				{
+					"signature" "physenv"
+				}
+			}
+		}
+
+		"Signatures"
+		{
+			"physenv"
+			{
+				"library"	"server"
+				"linux"		"@physenv"
+				"windows"	"\x8B\x0D\x2A\x2A\x2A\x2A\x8B\x11\x8B\x40\x24"
+				/* 8B 0D ? ? ? ? 8B 11 8B 40 24 */
+			}
+		}
+	}
+}
